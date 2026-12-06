@@ -4,6 +4,6 @@ cd "$(dirname "$(readlink -f "$0")")" || exit 1
 # If the Pi happens to be online, a newer version is fetched quietly in the background. It is used from the next start on.
 ( timeout 20 git pull --ff-only --quiet >/dev/null 2>&1 & )
 browser="$(command -v chromium-browser || command -v chromium)"
-exec "$browser" --kiosk --app="file://$PWD/valkyrie-battlefield.html" \
+exec "$browser" --kiosk --app="file://$PWD/Valkyrie_Battlefield.html" \
   --user-data-dir="$HOME/.valkyrie-battlefield" --no-first-run --password-store=basic \
   --noerrdialogs --disable-infobars --disable-pinch --overscroll-history-navigation=0 --disable-session-crashed-bubble
