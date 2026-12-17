@@ -1,92 +1,83 @@
-# Valentine-Ye-Game-Pocket-Arcade-Lab
-# GoF2 Pocket
+# Valkyrie Battlefield
 
-Porting the open-source *Galaxy on Fire 2* remake to a Raspberry Pi 5, and building
-it into a single-game handheld with a 3D-printed shell.
+**Valentine Ye** · Parsons School of Design · MFA Design and Technology · Fall 2026<br>
+*Small Linux Devices, Large Language Models* · Playable prototype · v0.9.0
 
-**Status:** concept → proposal → prototype → working → released
+I built a single-player space combat and trading game for the Raspberry Pi 5. The ship you fly is called **Sunlance**. I carried its gold wings, black panels and red markings into the **Golden Bald Eagle Spaceship**, a 3D-printed enclosure for the Pi and its touchscreen.
 
-## Why this game
+**[Software](software/README.md)** · **[Hardware](hardware/README.md)** · [Quick Start](#quick-start) · [AI Disclosure](#ai-disclosure) · [License](#license)
 
-Galaxy on Fire 2 (FISHLABS, 2010) is a single-player space shooter. I have played it
-since 2019; when anyone asks what game I like, this is the answer. The course asked
-me to choose between building a platform for many games and devoting a semester to
-one game I love. This is the second kind.
+![Rear view of the Golden Bald Eagle Spaceship with both wings and the raised cover over the Pi](images/hardware/rear-detail.jpg)
 
-## What exists already
+![Valkyrie Battlefield running on the touchscreen with the title menu over a blue planet](images/hardware/title-screen.jpg)
 
-[JoppieToppie/Galaxy-on-Fire-2-Unity-Remake](https://github.com/JoppieToppie/Galaxy-on-Fire-2-Unity-Remake)
-is a Unity 6 remake built from the decompiled original code and the original assets.
-The full campaign and both add-ons are playable; controllers are supported. It ships
-builds for Windows, Android and Linux x86_64 — **not for ARM64 Linux**, which is what
-a Raspberry Pi 5 runs. That gap is this project.
+## Why I Built It
 
-## What this project does (planned)
+I started playing *Galaxy on Fire 2* in 2019. Seven years later, the part I still think about is the trip between buying cargo and selling it. An empty ship can afford to chase pirates. With most of my money in the hold, I just want to make it to the station.
 
-1. Build the remake for aarch64 Linux and get it running on a Pi 5.
-2. Make it feel like a handheld: boots straight into the game, controller mapped,
-   screen and performance tuned for the Pi's GPU.
-3. A shell designed in Fusion 360 and printed on my own 3D printers.
+I built a smaller universe around that decision. At the Tallow jumpgate, pirates ask for 1,500 credits. Replacing all four of your starting missiles costs 1,600. The fight can cost you more than the toll even if you win.
 
-## Minimum viable product
+## Explore the Project
 
-The remake's main menu renders on the Pi 5. Then: one mission playable with a
-controller at a tolerable frame rate.
+### [Software](software/README.md)
 
-## Risks, named up front
+[Main Menu](software/README.md#main-menu-introduction) · [Garage](software/README.md#introduction-to-the-garage) · [Map](software/README.md#map) · [Space Lounge](software/README.md#space-lounge) · [Flight Status](software/README.md#flight-status)
 
-- **Unity on ARM64 Linux.** This is the unknown. If a native Linux ARM64 build does
-  not work, the fallback is running Android on the Pi 5 and installing the remake's
-  Android APK. Either way the device is a Pi 5 and the game is this one.
-- **Performance.** The remake uses Unity's URP; the Pi 5's GPU is modest. Expect a
-  lot of tuning — resolution, effects, frame caps. That tuning is where the AI
-  co-development happens.
-- **Rights.** The remake is a fan project built on FISHLABS's assets. This repo will
-  never redistribute game assets; it holds only my build scripts, configs, shell
-  files and notes. The ethics of decompiling and preserving a game its publisher no
-  longer maintains is a topic I intend to write about honestly, since this course
-  asks for it.
+[First Trade Route](software/GUIDE.md#first-trade-route) · [Controls](software/GUIDE.md#controls) · [Game Architecture](software/GUIDE.md#game-architecture)
 
-## Hardware
+### [Hardware](hardware/README.md)
 
-- Raspberry Pi 5 (16 GB), aarch64
-- Display and controller: to be chosen (tracked in Issues)
-- Shell: 3D-printed, Handmade refined (FDM 3D Printing, Stereolithography Resin Printing)
+[Blender and Prototype](hardware/README.md#blender-model-and-printed-prototype) · [Fabrication](hardware/README.md#printing-the-wings) · [Prototype Demonstration](hardware/README.md#prototype-demonstration)
 
-## Development setup
+## Quick Start
 
-- Cloud node: Azure, Ubuntu Server 24.04 Arm64, `Standard_B4pls_v2` (4 vCPU, 8 GB),
-  on Tailscale. Oracle Free Tier rejected my sign-up; Azure for Students was the
-  fallback, and its region and quota restrictions took one long night to work
-  around — documented in `docs/azure-node-notes.md`.
-- Node and device are both aarch64, so what builds on the node runs on the Pi.
+**Mac or PC.** Download the [source ZIP](https://github.com/Small-Linux-Device-LLMs-Fall-2026/Valentine-Ye-Game-Pocket-Arcade-Lab/archive/refs/heads/main.zip), extract it and open [Valkyrie_Battlefield.html](Valkyrie_Battlefield.html) from the extracted folder in a WebGL browser. Stay online for Three.js unless `three.min.js` is already beside the HTML file. Select **Start new game**. The first station is **Aurel Prime**.
 
-## Models
+**Raspberry Pi 5.** Use Raspberry Pi OS with a desktop, Chromium, Git, Bash and curl. From a terminal on the desktop, run the following as your usual user while online.
 
-Co-authored with AI models, attributed per the course's
-[ATTRIBUTION.md](https://github.com/mfadt/sld-fall-2026/blob/main/ATTRIBUTION.md):
+```bash
+git clone https://github.com/Small-Linux-Device-LLMs-Fall-2026/Valentine-Ye-Game-Pocket-Arcade-Lab.git
+cd Valentine-Ye-Game-Pocket-Arcade-Lab
+bash pi-setup.sh
+./play.sh
+```
 
-- **Claude Fable 5.1** (Anthropic) — planning, build scripts, documentation
-- **gemma4:e4b** via Ollama, self-hosted on the cloud node — local coding assistant
-  from Week 11
+If you downloaded the ZIP, open a terminal in the extracted folder and run only the last two commands. [Setup](pi-setup.sh) downloads Three.js r128 and adds **Games → Valkyrie Battlefield** to the desktop menu. The [launcher](play.sh) runs the local game in Chromium kiosk mode. Select **Quit Game** to leave.
 
-Every commit a model contributed to carries a `Co-Authored-By:` trailer.
+**First Flight.** Choose **Launch**. Steer with the on-screen stick or WASD. Press **T** to cycle targets, **Space** to fire, and **F** to dock when prompted. The [flight guide](software/GUIDE.md#first-trade-route) walks through a complete sale.
 
-## Precedents
+## Status and Limitations
 
-- [Galaxy-on-Fire-2-Unity-Remake](https://github.com/JoppieToppie/Galaxy-on-Fire-2-Unity-Remake) — the thing being ported
-- [ETK, the Emulation Tuning Kit](https://github.com/mercurious/etk) — the course case study: build on the node, deploy to a handheld
-- [RetroPie](https://retropie.org.uk/) — the platform route I decided not to take
+- The game supports keyboard, touchscreen and gamepad input. The prototype uses a 16 GB Pi 5 and a DFRobot 7-inch DSI capacitive touchscreen. You can play without the custom shell.
+- The two add-ons in the menu are unavailable in this build. Saves and screenshots stay in the browser profile. Use the same launcher to find them again.
+- After setup the Pi can load the game offline. Web fonts may fall back to system fonts. In a Git clone the launcher also attempts a background update, so a later launch may use newer code.
+- The hardware guide includes prototype photos and Blender views. It does not include printable model files.
 
-## Known behaviour
+[Run the Checks](software/GUIDE.md#verification) · [Report a Problem](https://github.com/Small-Linux-Device-LLMs-Fall-2026/Valentine-Ye-Game-Pocket-Arcade-Lab/issues) · [Release Notes](RELEASE_NOTES.md)
 
-Nothing runs yet. This README is the proposal.
+## AI Disclosure
 
-## Transcripts
+I used Anthropic’s **Claude Fable 5.2** to build the core structure of *Valkyrie Battlefield*. The trading and combat mechanics in *Galaxy on Fire 2* served as my starting point.
 
-Links to working transcripts will be added at each milestone.
+I designed a modular protective case for the Raspberry Pi 5 and the DFRobot 7-inch capacitive touchscreen. With the **Claude Blender MCP Plugin**, I used parametric modeling in Blender to create five parts.
+
+- **1 ×** protective frame for the touchscreen
+- **2 ×** decorative Golden Bald Eagle wings
+- **2 ×** stand bases, one for each wing
+
+I used **Codex Astra 6 series AI models** to check the game mechanics and review the documentation hierarchy. The [AI and Project Credits](ATTRIBUTION.md) describe each tool’s role in more detail.
+
+*Valkyrie Battlefield* is a single-player game that runs without an AI account or a model server. For instructions on how to launch the game, see [Quick Start](#quick-start).
+
+## Credits
+
+- **Valentine Ye** · Game and hardware design, visual direction, fabrication and assembly.
+- **Blender Render by Claude & Blender MCP** · [Model and Prototype Comparisons](hardware/README.md#blender-model-and-printed-prototype).
+- **Fishlabs** · *Galaxy on Fire 2* inspired the trading and combat structure and the faction names. This is an independent student project.
+- **[Three.js r128](https://github.com/mrdoob/three.js/tree/r128)** · WebGL rendering. **[Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch)** and **[Inter](https://fonts.google.com/specimen/Inter)** · Interface typography.
 
 ## License
 
-To be chosen in the Week 4 discussion. Leaning MIT for my own files; the remake and
-the game keep their own terms.
+I retain the rights to my original code, documentation, photographs, artwork, Blender renders and enclosure design. Please contact me before reusing them. See the [rights notice](LICENSE) and [third-party credits](ATTRIBUTION.md#third-party-materials).
+
+[Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Course Project Card](https://github.com/mfadt/sld-fall-2026/blob/main/projects/yeeeruiy7724-cmyk.md)
