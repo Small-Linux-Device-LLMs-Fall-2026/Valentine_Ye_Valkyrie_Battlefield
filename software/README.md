@@ -81,7 +81,7 @@ The Vossk Empire is a nation of arthropods with formidable military strength, ye
 
 The Mido Confederation is a rebel organization that broke away from the Nivelian Republic. A motley assortment of people make up its ranks. Led primarily by Nivelians, the Confederation has also recruited people of conviction from different parts of the Galaxy with the aim of establishing its own independent government.
 
-The Mido Confederation was once ravaged by a violent supernova explosion. Parts of its territory remain bathed in intense gamma radiation to this day, and this radiation has given rise to unusual varieties of space ore. The disaster severely damaged the Mido Confederation’s infrastructure, leaving it behind the three nations mentioned above in military strength, scientific research capacity and infrastructure development. The state of public security is also a cause for grave concern.
+The Mido Confederation was once ravaged by a violent supernova explosion. Parts of its territory remain bathed in intense gamma radiation to this day, and this radiation has given rise to unusual varieties of space ore. The disaster severely damaged the Mido Confederation’s infrastructure, leaving it behind the three nations mentioned above in military strength, scientific research capacity and infrastructure development. The state of public security condition is also a prior issue for the whole Galaxy.
 
 ![Tallow selected on the Galaxy map, with Tallow Yard as its station.](<../images/gameplay/Map_Galaxy_Mido Confederation.png>)
 
