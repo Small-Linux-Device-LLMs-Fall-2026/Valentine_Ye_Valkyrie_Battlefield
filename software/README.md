@@ -45,6 +45,18 @@ The five tabs in the garage are **Garage**, [Space Lounge](#space-lounge), [Map]
 
 ### Personal Info · Your Reputation System
 
+There are two pairs of opposing factions in the Galaxy. <br>
+The Terran Federation and the Vossk Empire are rivals. <br>
+The Nivelian Republic and the Mido Confederation are rivals too. <br>
+
+However, the Terran Federation and the Nivelian Republic maintain a mutually neutral relationship, as do the Vossk Empire and the Mido Confederation.
+
+Within each pair, an increase in your reputation with one faction will result in a decrease in your reputation with its opposing faction, while your reputation with both factions in the other pair remains unaffected.
+
+Whether you are considered notorious also depends on this inverse relationship between opposing factions. For example, if you have exceptionally good relationships with the Nivelians, it also means that you are on exceptionally bad terms with the Mido Confederation. In the eyes of the Mido, you are notorious to them.
+
+Word of your notoriety will spread among their diplomats by word of mouth. Since your reputation system is publicly accessible, anyone can tell at a glance at your Personal Info Card.
+
 ![The Status tab shows the pilot record and standing with the two pairs of rival factions.](<../images/gameplay/Personal Info_Your Reputation System.png>)
 
 ### Missions
