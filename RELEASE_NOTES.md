@@ -22,7 +22,7 @@ After setup, play offline from the Games menu. Choose **Start new game** to begi
 - The add-ons listed on the main menu are unavailable.
 - Different browser profiles have separate saves. Album pictures can disappear after exit if browser database access fails.
 - A Git clone may update in the background on launch. Use the extracted release archive for a fixed version.
-- The hardware documentation includes photographs and Blender views. Printable models are not included.
+- The hardware documentation includes photographs and Blender views. Printable models files are not included.
 
 ## Verification
 
