@@ -87,7 +87,7 @@ The Mido Confederation was once ravaged by a violent supernova explosion. Parts 
 
 ### No Flag · Mercenary Separatist Territory
 
-No faction claims this territory. Armed mercenary groups control it piece by piece. It’s the crime capital of the Galaxy, a haven for black markets and a place to find rare goods. High-level players come here to trade rare equipments and hunt for extremely large amount of fortune. Nobody guarantees your safety, and mercenaries charge you a toll to pass through.
+No faction claims this territory. Armed mercenary groups control it piece by piece. It’s the crime capital of the Galaxy, a haven for black markets and a place to find rare goods. High-level players come here to trade rare equipments and hunt others like mercenaries for extremely large amount of fortune. Nobody guarantees your safety, and mercenaries charge you a toll to pass through.
 
 ![The Cinder Belt selected on the Galaxy map, with Free Port Ash as its station.](<../images/gameplay/Map_Galaxy_No Flag_Mercenary Separatist Territory.png>)
 
