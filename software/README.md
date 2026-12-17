@@ -73,7 +73,7 @@ The Nivelian Republic is a nation of bipedal reptiles, with highly advanced tech
 
 ### Vossk Empire
 
-The Vossk Empire is a nation of arthropods with formidable military strength, yet public security is poor throughout its sphere of influence, particularly in the border regions, where violent incidents are frequent. The Vossk Empire is also a region where black market transactions and other dealings of dubious legality are commonplace. Corruption is rampant among the Empire’s high-ranking officials, and traitors and wanted criminals often flee the Empire and end up on the Galaxy’s most-wanted list with bounties on their heads.
+The Vossk Empire is a nation of arthropods with formidable military strength, yet public security is poor throughout its sphere of influence, particularly in the border regions, where violent incidents are frequent. The Vossk Empire is also a region where black market transactions and other dealings of dubious legality are commonplace. Corruption is deeply rooted among the Empire’s high ranking officials, and traitors and wanted criminals often flee the Empire and end up on the Galaxy’s most-wanted list with bounties on their heads.
 
 ![Kharun selected on the Galaxy map, with Kharun Bastion as its station.](<../images/gameplay/Map_Galaxy_Vossk_Empire.png>)
 
