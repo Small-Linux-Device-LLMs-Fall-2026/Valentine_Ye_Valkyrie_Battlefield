@@ -65,7 +65,7 @@ So, make sure to control your reputation system wisely, keep being balanced amon
 
 The way of earning money in the Galaxy. <br>
 Seek opportunities by having conversations in Space Lounge. <br>
-In my version of game, you can accept one mission at one time (until you finish or abandon it).
+In my version of the game, you can accept one mission at one time (until you finish or abandon it).
 
 ![A courier mission offers 3,900 credits for delivering 10 tons to Free Port Ash.](<../images/gameplay/Missions (the way of earning money).png>)
 
@@ -116,7 +116,7 @@ No faction claims this territory. Armed mercenary groups control it piece by pie
 ### Space Lounge Conversation 1
 
 Make a deal with a diplomat you occasionally meet with in a Space Lounge, in order to make your reputation system look better when you are notorious. <br>
-Player can choose to keep their notorious reputation, or pay amount of money to these diplomats for correction, all these decisions are depending on your needs, whether you decide to become a regular citizen with nice reputation (publicly), or becoming the most dangerous but attractive & popular bounty hunter in the Galaxy.
+Player can choose to keep their notorious reputation, or pay a certain amount of money to these diplomats for correction, all these decisions are depending on your needs, whether you decide to become a regular citizen with nice reputation (publicly), or becoming the most dangerous but attractive & popular bounty hunter in the Galaxy.
 
 ![Idris Kane offers to settle a faction rivalry for 20,000 credits.](<../images/gameplay/Space Lounge Conversation 1_Make a deal with a diplomat you occasionally meet with, in order to make your reputation system look better when you are notorious.png>)
 
@@ -160,4 +160,4 @@ Talk to a stranger that comes from outside of the Galaxy (they can be any specie
 
 ---
 
-[Back to Top](#software) · [First Trade Route](GUIDE.md#first-trade-route) · [Controls](GUIDE.md#controls) · [Game Architecture](GUIDE.md#game-architecture) · [Verification](GUIDE.md#verification)
+[Back to Top](#software-game) · [First Trade Route](GUIDE.md#first-trade-route) · [Controls](GUIDE.md#controls) · [Game Architecture](GUIDE.md#game-architecture) · [Verification](GUIDE.md#verification)
