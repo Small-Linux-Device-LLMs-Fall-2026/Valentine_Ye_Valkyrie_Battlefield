@@ -5,7 +5,7 @@
 
 I built a single-player space combat and trading game for the Raspberry Pi 5. The ship you fly was inspired by my favorite ship in Galaxy on Fire 2, called **Kinzer RS**. I referenced its gold wings, black panels and red markings into the **Golden Bald Eagle Spaceship**, a 3D-printed protective case kits for the Raspberry Pi 5 and its DFRobot 7 inch capacitive touchscreen.
 
-**[Software](software/README.md)** · **[Hardware](hardware/README.md)** · [Quick Start](#quick-start) · [AI Disclosure](#ai-disclosure) · [License](#license)
+**[Software: Game](software/README.md)** · **[Hardware: 3D Printing Design & Production](hardware/README.md)** · [Quick Start](#quick-start) · [AI Disclosure](#ai-disclosure) · [License](#license)
 
 ![Rear view of the Golden Bald Eagle Spaceship with both wings and the raised cover over the Pi](images/hardware/rear-detail.jpg)
 
