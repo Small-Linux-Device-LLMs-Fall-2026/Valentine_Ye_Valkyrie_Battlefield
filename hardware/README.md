@@ -1,6 +1,6 @@
-# Hardware
+# Hardware: 3D Printing Design & Production
 
-[Project Home](../README.md) · [Software](../software/README.md) · [Hardware](../hardware/README.md) · [AI Disclosure](../README.md#ai-disclosure)
+[Project Home](../README.md) · [Software: Game](../software/README.md) · [Hardware: 3D Printing Design & Production](../hardware/README.md) · [AI Disclosure](../README.md#ai-disclosure)
 
 ## Golden Bald Eagle Spaceship
 
