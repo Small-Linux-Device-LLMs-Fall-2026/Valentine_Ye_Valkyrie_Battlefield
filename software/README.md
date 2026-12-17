@@ -99,7 +99,8 @@ No faction claims this territory. Armed mercenary groups control it piece by pie
 
 ### Space Lounge Conversation 1
 
-Make a deal with a diplomat you occasionally meet with, in order to make your reputation system look better when you are notorious.
+Make a deal with a diplomat you occasionally meet with in a Space Lounge, in order to make your reputation system look better when you are notorious. <br>
+Player can choose to keep their notorious reputation, or pay amount of money to these diplomats for correction, all these decisions are depending on your needs, whether you decide to become a regular citizen with nice reputation (publicly), or becoming the most dangerous but attractive & popular bounty hunter in the Galaxy.
 
 ![Idris Kane offers to settle a faction rivalry for 20,000 credits.](<../images/gameplay/Space Lounge Conversation 1_Make a deal with a diplomat you occasionally meet with, in order to make your reputation system look better when you are notorious.png>)
 
