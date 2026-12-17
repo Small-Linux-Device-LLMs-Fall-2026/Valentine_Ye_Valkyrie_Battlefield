@@ -63,7 +63,9 @@ So, make sure to control your reputation system wisely, keep being balanced amon
 
 ### Missions
 
-The way of earning money in the Galaxy.
+The way of earning money in the Galaxy. <br>
+Seek opportunities by having conversations in Space Lounge. <br>
+In my version of game, you can accept one mission at one time (until you finish or abandon it).
 
 ![A courier mission offers 3,900 credits for delivering 10 tons to Free Port Ash.](<../images/gameplay/Missions (the way of earning money).png>)
 
