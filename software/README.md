@@ -55,7 +55,9 @@ Within each pair, an increase in your reputation with one faction will result in
 
 Whether you are considered notorious also depends on this inverse relationship between opposing factions. For example, if you have exceptionally good relationships with the Nivelians, it also means that you are on exceptionally bad terms with the Mido Confederation. In the eyes of the Mido, you are notorious to them.
 
-And if you are facing the situation of becoming "notorious", word of your notoriety will spread among their diplomats by word of mouth. Since your reputation system is publicly accessible, anyone can tell at a glance at your Personal Info Card.
+And if you are facing the situation of becoming "notorious", word of your notoriety will spread among their diplomats by word of mouth. Since your reputation system is publicly accessible, anyone can tell at a glance at your Personal Info Card. <br>
+
+So, make sure to control your reputation system wisely, keep being balanced among different factions can guarantee you peaceful trips within the Galaxy, but adjusting your tendencies of taking sides will also bring you something unexpected.
 
 ![The Status tab shows the pilot record and standing with the two pairs of rival factions.](<../images/gameplay/Personal Info_Your Reputation System.png>)
 
