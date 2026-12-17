@@ -1,6 +1,6 @@
-# Software
+# Software: Game
 
-[Project Home](../README.md) · [Hardware](../hardware/README.md) · [Quick Start](../README.md#quick-start) · [AI Disclosure](../README.md#ai-disclosure)
+[Project Home](../README.md) · [Hardware: 3D Printing Design & Production](../hardware/README.md) · [Quick Start](../README.md#quick-start) · [AI Disclosure](../README.md#ai-disclosure)
 
 [Main Menu](#main-menu-introduction) · [Garage](#introduction-to-the-garage) · [Map](#map) · [Space Lounge](#space-lounge) · [Flight Status](#flight-status)
 
