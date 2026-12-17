@@ -10,7 +10,6 @@
 | Claude Fable 5.2 · Anthropic | Helped me build the core game structure using the trading and combat mechanics of *Galaxy on Fire 2* as a starting point. |
 | Claude Blender MCP Plugin | Connected Claude to Blender for parametric modeling and rendering of my modular case, including the touchscreen frame, two wings and two stand bases. The [side and rear comparisons](hardware/README.md#blender-model-and-printed-prototype) show the Blender views alongside my prints. |
 | Codex Astra 6 series AI models | Helped me check the game mechanics and review the structure of the documentation. |
-| GPT-6 · OpenAI Codex | Wrote the gameplay checks and helped organize the screenshots, translate the faction descriptions and revise the documentation. |
 
 **Blender Render by Claude & Blender MCP**<br>
 **Physical design, fabrication and assembly by Valentine Ye**
